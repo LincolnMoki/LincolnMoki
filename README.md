@@ -51,7 +51,7 @@ I build resilient backend microservices, streaming AI endpoints, and cloud-nativ
 A serverless Python API streaming grounded response chunks from `gemini-3.6-flash` directly into a client drawer UI.
 * **Key Features:** ~400 ms Time-To-First-Token (TTFT), strict anti-hallucination system prompt guardrails, and deterministic context injection.
 * **Tech Stack:** Python | FastAPI / Vercel Serverless | Gemini API | Vanilla JS (`ReadableStream`)
-* **Live API:** [my-portfolio-lincoln13.vercel.app/api/chat](https://my-portfolio-lincoln13.vercel.app/api/chat)
+* **Live API:** [lincolnmoki.github.io/MyPortfolio/](https://lincolnmoki.github.io/MyPortfolio/)
 
 ### 💳 **Usage Metering & Billing Engine**
 An asynchronous backend engine managing API usage tracking, rate limiting, and subscription enforcement.
